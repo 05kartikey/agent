@@ -1,0 +1,25 @@
+# Environment variables
+.env
+*.env
+
+# Database files
+*.db
+
+# Vector store binaries
+hr_assis/vectorstore/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
