@@ -1,5 +1,5 @@
 """
-Model + Tools + Memory + Human-in-loop (HITL) agent core. 
+Model + Tools + Memory + Human-in-loop (HITL) agent core.
 
 flow:
 User -> LLM(reason) -> select tool -> Human Approval -> MCP Tool -> GitHub API -> LLM(response)
